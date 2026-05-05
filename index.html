@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ali Haider Naeem - AI Developer Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <a href="#home" class="logo">Ali Haider Naeem</a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="theme-toggle">
+                <i class="fas fa-moon" id="theme-icon"></i>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="profile-image">
+                    <img src="Capture.JPG" alt="Ali Haider Naeem">
+                </div>
+                <div class="hero-text">
+                    <h1>Hi, I'm <span class="name">Ali Haider Naeem</span></h1>
+                    <h2 class="typing-text">AI Developer</h2>
+                    <p>BSCS student passionate about AI, machine learning, and creating innovative web solutions for freelancers.</p>
+                    <div class="hero-buttons">
+                        <a href="#projects" class="cta-button primary">View My Work</a>
+                        <a href="#contact" class="cta-button secondary">Hire Me</a>
+                    </div>
+                </div>
+            </div>
+            <div class="scroll-indicator">
+                <i class="fas fa-chevron-down"></i>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="container">
+            <h2>About Me</h2>
+            <div class="about-content">
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1515853191710-4db39aa5fe64?w=400&h=400&fit=crop" alt="AI Development">
+                </div>
+                <div class="about-text">
+                    <p>I'm Ali Haider Naeem, a dedicated BSCS student with a passion for Artificial Intelligence and web development. As an aspiring AI developer and freelancer, I specialize in creating intelligent solutions that solve real-world problems.</p>
+                    <p>My journey in tech started with web development, and I've expanded into AI/ML, combining both to build innovative applications. I'm always eager to learn new technologies and take on challenging projects.</p>
+                    <h3>Education</h3>
+                    <p>Bachelor of Science in Computer Science (BSCS), Ongoing</p>
+                    <h3>Interests</h3>
+                    <ul>
+                        <li>Artificial Intelligence & Machine Learning</li>
+                        <li>Web Development & UI/UX</li>
+                        <li>Freelancing & Entrepreneurship</li>
+                        <li>Open Source Contributions</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2>Featured Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card" data-project="1">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1551288049-bebda4e15d78?w=600&h=300&fit=crop" alt="Web Scraper Project">
+                    </div>
+                    <h3>Advanced Web Scraper</h3>
+                    <p>Production-ready web scraper with Flask dashboard, Selenium support, proxy rotation, data visualization & CSV/Excel/JSON export.</p>
+                    <div class="project-tech">Python • Flask • BeautifulSoup • Pandas</div>
+                    <div class="project-buttons">
+                        <a href="#" class="btn primary">Live Demo</a>
+                        <a href="https://github.com/alii474/web-scraper-project" target="_blank" class="btn secondary">Source Code</a>
+                    </div>
+                </div>
+                <div class="project-card" data-project="2">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1571019614242-c5c2b0bea1c6?w=600&h=300&fit=crop" alt="Run-Track Fitness App">
+                    </div>
+                    <h3>RunTrack - Fitness Tracker</h3>
+                    <p>GPS fitness tracking web app with user authentication, activity tracking, Google Fit integration & responsive dashboard.</p>
+                    <div class="project-tech">JavaScript • HTML • CSS • Google Fit API</div>
+                    <div class="project-buttons">
+                        <a href="#" class="btn primary">Live Demo</a>
+                        <a href="https://github.com/alii474/Run-Track" target="_blank" class="btn secondary">Source Code</a>
+                    </div>
+                </div>
+                <div class="project-card" data-project="3">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1604799806109-948ac45e3b3a?w=600&h=300&fit=crop" alt="Super Market Management System">
+                    </div>
+                    <h3>Supermarket Management System</h3>
+                    <p>Complete inventory & billing system with admin/customer modules, queue-based order processing & persistent file storage.</p>
+                    <div class="project-tech">C++ • File Handling • Data Structures</div>
+                    <div class="project-buttons">
+                        <a href="#" class="btn primary">Live Demo</a>
+                        <a href="https://github.com/alii474/Super-Market-Management-System" target="_blank" class="btn secondary">Source Code</a>
+                    </div>
+                </div>
+                <div class="project-card" data-project="4">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&h=300&fit=crop" alt="Portfolio Website">
+                    </div>
+                    <h3>Developer Portfolio</h3>
+                    <p>Modern glassmorphism portfolio with dark/light mode, typing animation, AI chatbot & smooth scroll-triggered animations.</p>
+                    <div class="project-tech">HTML • CSS • JavaScript</div>
+                    <div class="project-buttons">
+                        <a href="#" class="btn primary">Live Demo</a>
+                        <a href="https://github.com/alii474" target="_blank" class="btn secondary">Source Code</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2>Skills & Expertise</h2>
+            <div class="skills-grid">
+                <div class="skill">
+                    <div class="skill-header">
+                        <h3>Python</h3>
+                        <span class="skill-percentage">90%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress" data-width="90%"></div>
+                    </div>
+                </div>
+                <div class="skill">
+                    <div class="skill-header">
+                        <h3>Machine Learning</h3>
+                        <span class="skill-percentage">85%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress" data-width="85%"></div>
+                    </div>
+                </div>
+                <div class="skill">
+                    <div class="skill-header">
+                        <h3>JavaScript</h3>
+                        <span class="skill-percentage">80%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress" data-width="80%"></div>
+                    </div>
+                </div>
+                <div class="skill">
+                    <div class="skill-header">
+                        <h3>React</h3>
+                        <span class="skill-percentage">75%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress" data-width="75%"></div>
+                    </div>
+                </div>
+                <div class="skill">
+                    <div class="skill-header">
+                        <h3>TensorFlow</h3>
+                        <span class="skill-percentage">70%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress" data-width="70%"></div>
+                    </div>
+                </div>
+                <div class="skill">
+                    <div class="skill-header">
+                        <h3>HTML/CSS</h3>
+                        <span class="skill-percentage">85%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress" data-width="85%"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Get In Touch</h2>
+            <div class="contact-content">
+                <form class="contact-form" id="contact-form">
+                    <div class="form-group">
+                        <input type="text" name="name" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" name="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea name="message" placeholder="Your Message" required></textarea>
+                    </div>
+                    <button type="submit" class="btn primary">Send Message</button>
+                </form>
+                <div class="contact-info">
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <span>alihaider.naeem@email.com</span>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-phone"></i>
+                        <span>+92 300 1234567</span>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Lahore, Pakistan</span>
+                    </div>
+                    <div class="social-links">
+                        <a href="https://github.com/alii474" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Upwork"><i class="fab fa-upwork"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Ali Haider Naeem. All rights reserved.</p>
+            <p>Made with <i class="fas fa-heart"></i> for AI and Web Development</p>
+        </div>
+    </footer>
+
+    <!-- Floating Chatbot -->
+    <div class="chatbot" id="chatbot">
+        <div class="chatbot-header" id="chatbot-header">
+            <i class="fas fa-robot"></i>
+            <span>AI Assistant</span>
+            <button class="chatbot-close" id="chatbot-close">&times;</button>
+        </div>
+        <div class="chatbot-messages" id="chatbot-messages">
+            <div class="message bot-message">Hi! I'm Ali's AI assistant. How can I help you today?</div>
+        </div>
+        <div class="chatbot-input">
+            <input type="text" placeholder="Type your message..." id="chatbot-input-field">
+            <button id="chatbot-send"><i class="fas fa-paper-plane"></i></button>
+        </div>
+    </div>
+    <div class="chatbot-toggle" id="chatbot-toggle">
+        <i class="fas fa-comment-dots"></i>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
